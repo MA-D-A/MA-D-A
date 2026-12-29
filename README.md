@@ -6,7 +6,7 @@
  
 - 🔭 I'm currently working on **my LIFE**
  
-- 🌱 I'm currently learning **appsec journey**
+- 🌱 I'm currently learning **appsec**
  
 - 👯 I'm looking to collaborate on **security projects**
  
