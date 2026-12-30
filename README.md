@@ -7,6 +7,7 @@
 
 
  <img align="right" src="kudajoget.gif" width="250" alt="kudajoget gif">
+ 
 - 🔭 I'm currently working on **ON my life**
  
 - 🌱 I'm currently learning **appsec journey**
