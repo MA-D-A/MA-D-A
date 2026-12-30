@@ -28,5 +28,4 @@
  
 ### GitHub Stats:
  
-![GitHub stats](https://gitglance-eight.vercel.app/api/donut?username=MA-D-A&style=orbs&theme=crimson)
- 
+![](./profile-3d-contrib/profile-night-rainbow.svg) 
