@@ -3,7 +3,10 @@
 ### Some one try to have fUn
  
 ![Profile views](https://komarev.com/ghpvc/?username=MA-D-A&label=Profile%20views&color=0e75b6&style=flat)
- 
+
+
+
+ <img align="right" src="kudajoget.gif" width="250" alt="kudajoget gif">
 - 🔭 I'm currently working on **ON my life**
  
 - 🌱 I'm currently learning **appsec journey**
